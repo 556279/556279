@@ -232,7 +232,7 @@ window.onerror = function(m){ var w = document.getElementById("warn"); if (w) { 
 var $ = function(i){ return document.getElementById(i); };
 var pad = function(x){ return (x < 10 ? "0" : "") + x; };
 var KEY = "payroll-v3";
-var CFG0 = {rate:"", step:"", hpd:8, days:22, ot:1, nm:2.08333, na:3, nwm:2.5, nwa:2.5, np:"", hi:"", lt:"", bonus:60000, adj:0, ei:0.9, union:"", unv:2, off:[], xm:"reg", xmv:2, setup:false, tg1:"", tt1:"", tg2:"", tt2:"", tg3:"", tt3:""};
+var CFG0 = {rate:"", step:"", hpd:8, days:22, ot:1, nm:2.5, na:2.5, nwm:2.5, nwa:2.5, np:"", hi:"", lt:"", bonus:60000, adj:0, ei:0.9, union:"", unv:2, off:[], xm:"reg", xmv:2, setup:false, tg1:"", tt1:"", tg2:"", tt2:"", tg3:"", tt3:""};
 var S = {sched:{}, ex:{}, cfg:{}}, old = false;
 var raw = null; try { raw = localStorage.getItem(KEY); } catch (e) {}
 try { var r = JSON.parse(raw); if (r) { S = r; old = !!(r.cfg && r.cfg.rate !== undefined && r.cfg.setup === undefined); } } catch (e) {}
