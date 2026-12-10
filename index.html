@@ -240,7 +240,7 @@ S.sched = S.sched || {}; S.ex = S.ex || {}; S.cfg = S.cfg || {};
 if (old) { if (!("union" in S.cfg)) S.cfg.union = 2; S.cfg.setup = true; }
 if (S.cfg.xmv === undefined && S.cfg.xm !== undefined) S.cfg.xm = "reg";
 if (S.cfg.unv === undefined && String(S.cfg.union) === "0") S.cfg.union = "";
-if (!("nwm" in S.cfg) && parseFloat(S.cfg.nm) === 2 && parseFloat(S.cfg.na) === 3) S.cfg.nm = 2.08333;
+if ((parseFloat(S.cfg.nm) === 2 || parseFloat(S.cfg.nm) === 2.08333) && parseFloat(S.cfg.na) === 3) { S.cfg.nm = 2.5; S.cfg.na = 2.5; }
 for (var k0 in CFG0) if (!(k0 in S.cfg)) S.cfg[k0] = CFG0[k0];
 var PAY = {1:16911, 2:17056, 3:17201, 4:17345, 5:17491, 6:17636, 7:17767, 8:17901, 9:18034, 10:18167, 11:18300, 12:18432, 13:18565};
 if (!S.cfg.step) for (var sp in PAY) if (PAY[sp] === parseFloat(S.cfg.rate)) S.cfg.step = sp;
